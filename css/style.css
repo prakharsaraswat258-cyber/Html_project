@@ -432,3 +432,53 @@ a:hover { color: #08575A; }
   .filters select { width: 100%; }
   .filters .field { flex: 1 1 140px; }
 }
+
+/* ==================== Part 2: vehicle details page ==================== */
+
+/* ---------- vehicle details page ---------- */
+.details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+.details .photo {
+  border-radius: 12px;
+  border: 1px solid #DDE5E7;
+  box-shadow: 0 1px 2px rgba(16, 42, 42, 0.06), 0 2px 8px rgba(16, 42, 42, 0.06);
+}
+.details .tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.big-price { font-size: 26px; margin-bottom: 12px; }
+.date-list { margin: 0; padding-left: 20px; }
+.date-list li { margin-bottom: 4px; }
+.summary {
+  background: #FEF3E2;
+  border: 1px solid #F3D2A6;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 12px 0 16px;
+}
+.total {
+  font-size: 28px;
+  color: #B45309;
+  font-weight: 700;
+  margin: 4px 0;
+}
+.back {
+  display: inline-block;
+  margin-bottom: 16px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+.back:hover { text-decoration: underline; }
+
+/* ---------- phones (Part 2) ---------- */
+@media (max-width: 760px) {
+  .details { grid-template-columns: 1fr; }
+}
