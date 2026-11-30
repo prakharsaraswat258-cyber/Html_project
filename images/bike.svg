@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="120" viewBox="0 0 200 120">
+  <ellipse cx="100" cy="104" rx="78" ry="5" fill="#000" opacity="0.08"/>
+  <circle cx="50" cy="84" r="19" fill="none" stroke="#1F2933" stroke-width="7"/>
+  <circle cx="150" cy="84" r="19" fill="none" stroke="#1F2933" stroke-width="7"/>
+  <circle cx="50" cy="84" r="4" fill="#1F2933"/>
+  <circle cx="150" cy="84" r="4" fill="#1F2933"/>
+  <path d="M50 84 L82 62 L118 62 L150 84" fill="none" stroke="#D97706" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="88" y="62" width="24" height="15" rx="3" fill="#9AA5AB"/>
+  <path d="M80 62 Q86 44 106 44 L124 46 Q131 48 126 62 Z" fill="#D97706"/>
+  <path d="M58 55 L84 50 L86 57 L60 61 Z" fill="#1F2933"/>
+  <line x1="150" y1="84" x2="132" y2="40" stroke="#1F2933" stroke-width="5" stroke-linecap="round"/>
+  <line x1="124" y1="38" x2="141" y2="35" stroke="#1F2933" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="141" cy="48" r="5" fill="#FDE68A"/>
+</svg>
