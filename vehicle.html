@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vehicle - Vehicle Rental</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="container">
+    <!-- shown when the id in the address is wrong -->
+    <div class="card" id="not-found" hidden>
+      <h1>Vehicle not found.</h1>
+      <p><a href="vehicles.html">Back to all vehicles</a></p>
+    </div>
+
+    <div id="vehicle-page">
+      <a class="back" href="vehicles.html">&larr; All vehicles</a>
+      <div class="details">
+        <div id="photo-box"></div>
+        <div>
+          <div class="card">
+            <h1 id="v-name"></h1>
+            <div class="tags"><span class="tag tag-type" id="v-type"></span> <span class="tag" id="v-available"></span></div>
+            <p class="price big-price"><span id="v-price"></span> <small>/ day</small></p>
+            <p id="v-description"></p>
+            <p class="muted">Pay at pickup.<br>Bring your licence.</p>
+          </div>
+
+          <div class="msg msg-info" id="not-available" hidden>This vehicle is not available for new bookings right now.</div>
+
+          <div class="card" id="booking-card" hidden>
+            <h2>Choose your dates</h2>
+            <div class="form-row">
+              <div class="field">
+                <label for="start">Pickup date</label>
+                <input type="date" id="start" onchange="updateTotal()">
+              </div>
+              <div class="field">
+                <label for="end">Return date</label>
+                <input type="date" id="end" onchange="updateTotal()">
+              </div>
+            </div>
+            <div id="booking-msg"></div>
+            <div id="summary"></div>
+            <button class="btn" type="button" id="book-btn" onclick="bookVehicle()" disabled>Book</button>
+          </div>
+
+          <div class="card">
+            <h2>Booked dates</h2>
+            <div id="booked-dates"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/logic.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/notifications.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/vehicle.js"></script>
+</body>
+</html>
